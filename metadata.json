@@ -1,0 +1,5 @@
+{
+  "name": "User Management System",
+  "description": "A comprehensive user management dashboard demonstrating advanced React patterns, useEffect usage, and data fetching with TypeScript and Tailwind CSS.",
+  "requestFramePermissions": []
+}
